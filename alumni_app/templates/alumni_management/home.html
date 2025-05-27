@@ -1,0 +1,252 @@
+{% extends 'alumni_management/base.html' %}
+{% block title %}Beranda - Alumni Polinela{% endblock %}
+
+{% block content %}
+<!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center justify-content-center text-white text-center" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('data:image/jpeg;base64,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'); background-size: cover; background-position: center; height: 60vh; position: relative;">
+  <div class="hero-content z-2">
+    <h1 class="display-3 fw-bold mb-3 animate__animated animate__fadeInDown">Alumni Management</h1>
+    <p class="lead animate__animated animate__fadeInUp">Politeknik Negeri Lampung</p>
+    {% if not user.is_authenticated %}
+      <a href="{% url 'register' %}" class="btn btn-warning btn-lg mt-4 shadow animate__animated animate__fadeInUp">
+        <i class="fa-solid fa-user-plus"></i> Gabung Sekarang
+      </a>
+    {% endif %}
+  </div>
+</section>
+
+<!-- CONTENT SECTION -->
+<div class="container mt-5 fade-in text-center">
+  <h2 class="fw-bold">Terhubung Dengan Sesama Alumni</h2>
+  <p class="text-muted">Jalin koneksi profesional, berbagi pengalaman, dan kembangkan karier bersama komunitas alumni Polinela.</p>
+</div>
+
+<!-- CAROUSEL / SLIDER -->
+<div id="carouselExampleCaptions" class="carousel slide mt-5" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://lh3.googleusercontent.com/p/AF1QipMOciTUJYUDp0C_aIKHX5PeHu_dysk7lOgEAJwn=s680-w680-h510" class="d-block w-100 img-fluid shadow-sm rounded" alt="Kampus Polinela">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Kampus Polinela</h5>
+        <p>Tempat kami belajar dan berkembang menjadi pribadi yang siap bersaing di dunia profesional.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Rl2fW2M8yMbThCS0UvBaZMGAJzRye0sW4ERVs2BRz8eHxB5QVy7eT00y88vqI2Cxaf8&usqp=CAU" class="d-block w-100 img-fluid shadow-sm rounded" alt="Wisuda Polinela">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Wisuda Polinela</h5>
+        <p>Moment berharga yang akan selalu dikenang oleh alumni Polinela.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://polinela.ac.id/wp-content/uploads/2024/09/Polinela-Reuni-Akbar-Polinela-1.jpg" class="d-block w-100 img-fluid shadow-sm rounded" alt="Kegiatan Alumni">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Kegiatan Alumni</h5>
+        <p>Bergabung dalam berbagai acara dan kegiatan untuk mengembangkan jaringan profesional.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://polinela.ac.id/wp-content/uploads/2024/09/Polinela-Reuni-Akbar-Polinela-3.jpg" class="d-block w-100 img-fluid shadow-sm rounded" alt="Reuni Alumni">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Reuni Alumni Polinela</h5>
+        <p>Moment kebersamaan dan mempererat hubungan sesama alumni.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- TESTIMONIALS SECTION -->
+<div class="container mt-5">
+  <h2 class="fw-bold text-center mb-4">Apa Kata Alumni</h2>
+  <div class="row" data-aos="fade-up" data-aos-duration="1000">
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body text-center p-4">
+          <img src="https://randomuser.me/api/portraits/men/3.jpg" class="rounded-circle mb-3" alt="Alumni 1" width="100" height="100">
+          <h5 class="card-title">John Doe</h5>
+          <div class="small text-muted mb-3">Jurusan Ekonomi 2019</div>
+          <p class="card-text">"Pengalaman kuliah di Polinela sangat berharga. Kini saya memiliki jaringan yang luas dan karier yang cemerlang!"</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body text-center p-4">
+          <img src="https://randomuser.me/api/portraits/women/4.jpg" class="rounded-circle mb-3" alt="Alumni 2" width="100" height="100">
+          <h5 class="card-title">Jane Smith</h5>
+          <div class="small text-muted mb-3">Jurusan Teknologi Informasi 2020</div>
+          <p class="card-text">"Sistem informasi alumni sangat membantu dalam membangun koneksi dan menemukan peluang karier yang luar biasa."</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 mb-4">
+      <div class="card shadow-sm h-100">
+        <div class="card-body text-center p-4">
+          <img src="https://randomuser.me/api/portraits/men/5.jpg" class="rounded-circle mb-3" alt="Alumni 3" width="100" height="100">
+          <h5 class="card-title">Mark Johnson</h5>
+          <div class="small text-muted mb-3">Jurusan Pertanian 2018</div>
+          <p class="card-text">"Saya mendapatkan banyak kesempatan berharga untuk berkembang berkat komunitas alumni yang ada."</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- UPCOMING EVENTS -->
+<div class="container mt-5 text-center" data-aos="fade-up" data-aos-duration="1200">
+  <h2 class="fw-bold mb-4">Acara Mendatang</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="event-card">
+        <div class="card-body p-4">
+          <span class="event-tag career">Karier</span>
+          <h5 class="mt-3 mb-2">Webinar Pengembangan Karier</h5>
+          <div class="mb-3 text-muted">
+            <i class="fa-solid fa-calendar-days me-2"></i>30 April 2025, 10:00 WIB
+          </div>
+          <button class="btn btn-primary w-100">
+            <i class="fa-solid fa-user-plus me-2"></i>Daftar Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="event-card">
+        <div class="card-body p-4">
+          <span class="event-tag networking">Networking</span>
+          <h5 class="mt-3 mb-2">Reuni Alumni Polinela</h5>
+          <div class="mb-3 text-muted">
+            <i class="fa-solid fa-calendar-days me-2"></i>15 Mei 2025, 14:00 WIB
+          </div>
+          <button class="btn btn-primary w-100">
+            <i class="fa-solid fa-user-plus me-2"></i>Daftar Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="event-card">
+        <div class="card-body p-4">
+          <span class="event-tag workshop">Workshop</span>
+          <h5 class="mt-3 mb-2">Workshop Kewirausahaan</h5>
+          <div class="mb-3 text-muted">
+            <i class="fa-solid fa-calendar-days me-2"></i>5 Juni 2025, 09:00 WIB
+          </div>
+          <button class="btn btn-primary w-100">
+            <i class="fa-solid fa-user-plus me-2"></i>Daftar Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="event-card">
+        <div class="card-body p-4">
+          <span class="event-tag career">Teknologi</span>
+          <h5 class="mt-3 mb-2">Seminar Teknologi & Inovasi</h5>
+          <div class="mb-3 text-muted">
+            <i class="fa-solid fa-calendar-days me-2"></i>20 Juni 2025, 13:00 WIB
+          </div>
+          <button class="btn btn-primary w-100">
+            <i class="fa-solid fa-user-plus me-2"></i>Daftar Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="event-card">
+        <div class="card-body p-4">
+          <span class="event-tag networking">Regional</span>
+          <h5 class="mt-3 mb-2">Pertemuan Regional Alumni</h5>
+          <div class="mb-3 text-muted">
+            <i class="fa-solid fa-calendar-days me-2"></i>25 Juni 2025, 17:00 WIB
+          </div>
+          <button class="btn btn-primary w-100">
+            <i class="fa-solid fa-user-plus me-2"></i>Daftar Sekarang
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS SECTION -->
+<div class="container mt-5" data-aos="fade-up" data-aos-duration="1200">
+  <div class="row g-4">
+    <div class="col-md-3 col-sm-6">
+      <div class="stats-card text-center">
+        <div class="icon bg-gradient-primary mx-auto">
+          <i class="fa-solid fa-user-graduate"></i>
+        </div>
+        <div class="number">5,000+</div>
+        <div class="label">Alumni Terdaftar</div>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="stats-card text-center">
+        <div class="icon bg-gradient-success mx-auto">
+          <i class="fa-solid fa-briefcase"></i>
+        </div>
+        <div class="number">250+</div>
+        <div class="label">Perusahaan Partner</div>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="stats-card text-center">
+        <div class="icon bg-gradient-warning mx-auto">
+          <i class="fa-solid fa-calendar-check"></i>
+        </div>
+        <div class="number">120+</div>
+        <div class="label">Acara Tahunan</div>
+      </div>
+    </div>
+    <div class="col-md-3 col-sm-6">
+      <div class="stats-card text-center">
+        <div class="icon bg-gradient-danger mx-auto">
+          <i class="fa-solid fa-handshake"></i>
+        </div>
+        <div class="number">30+</div>
+        <div class="label">Program Kerjasama</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Back to Top Button -->
+<button onclick="scrollToTop()" id="backToTop" title="Kembali ke atas">↑</button>
+
+<script>
+  // Scroll ke atas
+  function scrollToTop() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+  // Tampilkan tombol saat scroll ke bawah
+  window.onscroll = function () {
+    const btn = document.getElementById("backToTop");
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+
+  // Inisialisasi AOS untuk animasi
+  document.addEventListener('DOMContentLoaded', function() {
+    AOS.init();
+  });
+</script>
+{% endblock %}
